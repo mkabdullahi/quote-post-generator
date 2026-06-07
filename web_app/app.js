@@ -219,7 +219,7 @@ function drawQuoteText(width, height) {
   ctx.font = `bold 120px 'DM Serif Display', serif`;
   ctx.fillStyle = state.theme.accent;
   ctx.textAlign = "left";
-  ctx.fillText('"', 60, 200);
+  ctx.fillText('“', 60, 310);
 
   // Draw main quote text
   const padding = 100;
@@ -263,7 +263,7 @@ function drawQuoteText(width, height) {
   ctx.font = `bold 120px 'DM Serif Display', serif`;
   ctx.fillStyle = state.theme.accent;
   ctx.textAlign = "right";
-  ctx.fillText('"', width - 60, height - 280);
+  ctx.fillText('”', width - 60, height - 390);
 
   // Draw footer section
   drawFooter(width, height);
@@ -285,7 +285,7 @@ function drawDecorativeDots(width, height) {
 }
 
 function drawAIWorksPill(width, height) {
-  const pillWidth = 160;
+  const pillWidth = 350;
   const pillHeight = 50;
   const x = width / 2 - pillWidth / 2;
   const y = 50;
@@ -302,7 +302,7 @@ function drawAIWorksPill(width, height) {
   ctx.stroke();
 
   // Draw text
-  ctx.font = `600 16px 'DM Sans', sans-serif`;
+  ctx.font = `600 36px 'DM Sans', sans-serif`;
   ctx.fillStyle = state.theme.accent;
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
@@ -323,16 +323,16 @@ function drawFooter(width, height) {
   ctx.globalAlpha = 1;
 
   // Draw footer text
-  ctx.font = `400 14px 'DM Sans', sans-serif`;
+  ctx.font = `400 16px 'DM Sans', sans-serif`;
   ctx.fillStyle = state.theme.muted || state.theme.accent;
   ctx.textAlign = "center";
   ctx.textBaseline = "top";
-  ctx.fillText("AI tips & tricks · under 3 minutes · every week", width / 2, footerY + 20);
+  ctx.fillText("AI tips & tricks · under 3 minutes", width / 2, footerY + 20);
 
   // Draw hashtag
-  ctx.font = `500 16px 'DM Sans', sans-serif`;
+  ctx.font = `500 21px 'DM Sans', sans-serif`;
   ctx.fillStyle = state.theme.accent;
-  ctx.fillText("#AIWorks", width / 2, footerY + 50);
+  ctx.fillText("@a_i_works", width / 2, footerY + 50);
 }
 
 // ── DOWNLOAD IMAGE ───────────────────────────────
